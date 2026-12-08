@@ -126,7 +126,7 @@ const projects = [
   {
     title: "Personal Portfolio",
     type: "Portfolio Website",
-    image: "/images/personal-portfolio.svg",
+    image: "/images/personal-portfolio.jpg",
     desc: "A responsive personal portfolio built with React to showcase my experience, skills, education and selected projects.",
     features: [
       "Responsive portfolio layout",
@@ -140,7 +140,7 @@ const projects = [
   {
     title: "Addis Eats",
     type: "Restaurant Platform",
-    image: "/images/addis-eats.svg",
+    image: "/images/addis-eats.png",
     desc: "A full restaurant web application with customer ordering and administration functionality.",
     features: [
       "Menu and category filtering",
