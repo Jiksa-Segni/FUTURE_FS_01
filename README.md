@@ -6,7 +6,7 @@ This project was developed as **Task 1 – Personal Professional Portfolio Websi
 
 ## Live Demo
 
-(https://jiksa-segni-dev-portfolio.vercel.app/)
+https://jiksa-segni-dev-portfolio.vercel.app/
 
 ## About the Project
 
