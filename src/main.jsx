@@ -226,7 +226,7 @@ function App() {
           ...formData,
           reply_to: formData.from_email,
         },
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
+        { publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY },
       );
 
       setFormStatus("success");
@@ -238,9 +238,19 @@ function App() {
         message: "",
       });
     } catch (error) {
-      console.error("EmailJS error:", error);
+      const errorStatus = error?.status ?? "network";
+      const errorDetails = error?.text || error?.message || String(error);
+      console.error("EmailJS error:", {
+        status: errorStatus,
+        text: error?.text,
+        message: error?.message,
+      });
       setFormStatus("error");
-      setFormMessage("Sorry, your message could not be sent. Please try again.");
+      setFormMessage(
+        import.meta.env.DEV
+          ? `EmailJS error (${errorStatus}): ${errorDetails}`
+          : "Sorry, your message could not be sent. Please try again.",
+      );
     }
   };
 
