@@ -358,13 +358,16 @@ function App() {
         </a>
         <button
           className="menu"
+          type="button"
           onClick={() => setOpen(!open)}
           aria-label={open ? "Close navigation" : "Open navigation"}
           aria-expanded={open}
+          aria-controls="main-navigation"
         >
           {open ? <X /> : <Menu />}
         </button>
         <nav
+          id="main-navigation"
           className={open ? "links open" : "links"}
           aria-label="Main navigation"
         >
