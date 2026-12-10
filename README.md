@@ -1,12 +1,12 @@
 # Personal Professional Portfolio Website
 
-A modern, responsive personal portfolio website built with **React.js and Vite** to showcase my professional profile, technical skills, projects, and development experience.
+A responsive personal portfolio built with **React and Vite** to showcase my professional profile, technical skills, projects, and development experience.
 
 This project was developed as **Task 1 – Personal Professional Portfolio Website** for the Future Interns Full Stack Web Development Internship.
 
 ## Live Demo
 
-https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/
+[View the live portfolio](https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/)
 
 ## About the Project
 
@@ -20,11 +20,11 @@ The website is designed to provide a clear and accessible way for recruiters, co
 - **Interactive Portfolio:** Selected projects and their descriptions.
 - **Technical Skills:** Overview of programming languages, frameworks, and tools.
 - **Experience and Education:** Academic and professional background.
-- **Contact Form:** Visitors can send messages through an integrated EmailJS service.
-- **Email Notifications:** Contact form submissions are delivered through the configured email service.
+- **Contact Form:** Accessible form validation and EmailJS delivery when credentials are configured.
 - **Responsive Design:** Layout adapts to different screen sizes.
-- **SEO Metadata:** Page title, description, and social-sharing metadata.
+- **SEO Metadata:** Page title, description, canonical URL, and Open Graph/Twitter sharing metadata.
 - **Social Links:** Direct access to professional platforms.
+- **Project Highlights:** Addis Eats and the AI-assisted short film *The Broken Door*.
 
 ## Technologies Used
 
@@ -63,7 +63,7 @@ npm install
 
 ### 4. Configure environment variables
 
-Create a `.env.local` file in the project root and add your EmailJS credentials:
+Create a `.env.local` file in the project root and add your EmailJS credentials if you want to enable contact form delivery:
 
 ```env
 VITE_EMAILJS_SERVICE_ID=your_service_id
@@ -89,15 +89,23 @@ Open the local URL provided by Vite in your browser.
 npm run build
 ```
 
+## Deployment
+
+The portfolio is deployed on Vercel at [jiksa-segni-dev-portfolio.vercel.app](https://jiksa-segni-dev-portfolio.vercel.app/).
+
+To deploy your own copy, import the GitHub repository into Vercel and keep the detected Vite settings: `npm run build` for the build command and `dist` for the output directory. Add the three `VITE_EMAILJS_*` variables in the Vercel project settings before deploying if the contact form should send email. Vite serves the project locally with `npm run dev` and generates the production site with `npm run build`.
+
 ## Project Structure
 
 ```text
 FUTURE_FS_01/
 ├── public/
+│   ├── images/
+│   ├── Jiksa Segni Cv.pdf
+│   └── profile.jpg
 ├── src/
 │   ├── main.jsx
 │   └── styles.css
-├── .env.local
 ├── .gitignore
 ├── index.html
 ├── package.json
