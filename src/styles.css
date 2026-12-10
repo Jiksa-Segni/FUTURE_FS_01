@@ -1155,6 +1155,12 @@ main > .section:not(.about):not(.contact) {
   font-weight: 600;
 }
 
+.field-error {
+  color: #ff9a9a;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
 .form-group input,
 .form-group textarea {
   width: 100%;
@@ -1172,6 +1178,11 @@ main > .section:not(.about):not(.contact) {
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: #39c89c;
+}
+
+.form-group input[aria-invalid="true"],
+.form-group textarea[aria-invalid="true"] {
+  border-color: #ff7777;
 }
 
 .form-group input::placeholder,
