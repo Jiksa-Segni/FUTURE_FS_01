@@ -129,6 +129,7 @@ const projects = [
     ],
     stack: ["React", "Node.js", "Express.js"],
     github: "https://github.com/Jiksa-Segni/Addis-Eats-next-day45-js",
+    liveDemo: "http://addis-eats-restaurant2.vercel.app/",
   },
   {
     title: "The Broken Door",
