@@ -117,33 +117,46 @@ const technologyColors = {
 
 const projects = [
   {
+    title: "Addis Eats",
+    type: "Restaurant Platform",
+    image: "/images/addis-eats.png",
+    desc: "A full-stack restaurant platform for browsing a menu, managing a cart, completing checkout, and handling restaurant operations.",
+    features: [
+      "Menu browsing and category filtering",
+      "Dish details and cart management",
+      "Checkout and form validation",
+      "Authentication and admin workflows",
+    ],
+    stack: ["React", "Node.js", "Express.js"],
+    github: "https://github.com/Jiksa-Segni/Addis-Eats-next-day45-js",
+  },
+  {
+    title: "The Broken Door",
+    type: "AI-Assisted Short Film",
+    desc: "An AI-assisted short film inspired by a personal experience, combining Amharic narration, English subtitles, and a documented Python production workflow.",
+    features: [
+      "Seven-scene cinematic story",
+      "Structured storyboard and schema validation",
+      "Modular image, video, narration, and music stages",
+      "Responsible AI-use disclosure",
+    ],
+    stack: ["Python", "JSON Schema", "AI-assisted production"],
+    github: "https://github.com/Jiksa-Segni/heritage-short",
+    preview: true,
+  },
+  {
     title: "Personal Portfolio",
     type: "Portfolio Website",
     image: "/images/personal-portfolio.jpg",
-    desc: "A responsive personal portfolio built with React to showcase my experience, skills, education and selected projects.",
+    desc: "A responsive portfolio built with React and Vite to present my background, technical skills, experience, and selected work.",
     features: [
       "Responsive portfolio layout",
       "Project and skills showcase",
       "Experience and education timeline",
-      "Contact and social links",
+      "EmailJS contact form",
     ],
-    stack: ["React", "JavaScript", "CSS"],
-    links: false,
-  },
-  {
-    title: "Addis Eats",
-    type: "Restaurant Platform",
-    image: "/images/addis-eats.png",
-    desc: "A full restaurant web application with customer ordering and administration functionality.",
-    features: [
-      "Menu and category filtering",
-      "Dish details and cart management",
-      "Checkout and form validation",
-      "Authentication and protected flows",
-      "Admin restaurant operations",
-    ],
-    stack: ["React", "Node.js", "Express.js"],
-    links: true,
+    stack: ["React", "Vite", "JavaScript", "CSS"],
+    github: "https://github.com/Jiksa-Segni/FUTURE_FS_01",
   },
   {
     title: "Enllite for All",
@@ -156,7 +169,6 @@ const projects = [
       "React-based interface development",
     ],
     stack: ["React", "HTML", "CSS"],
-    links: false,
   },
   {
     title: "Fingerprint-Based Voting System",
@@ -170,7 +182,6 @@ const projects = [
       "Hardware and software integration",
     ],
     stack: ["React", "Laravel", "Arduino"],
-    links: false,
   },
 ];
 
@@ -507,13 +518,20 @@ function App() {
                   <span>0{i + 1}</span>
                   <span>{p.type}</span>
                 </div>
-                <div className="project-preview">
-                  <img
-                    src={p.image}
-                    alt={`${p.title} project preview`}
-                    loading="lazy"
-                  />
-                  <span className="preview-label">PROJECT PREVIEW</span>
+                <div className={`project-preview${p.preview ? " project-preview-art" : ""}`}>
+                  {p.image ? (
+                    <img
+                      src={p.image}
+                      alt={`${p.title} project preview`}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <div className="project-art" aria-label={`${p.title}, an AI-assisted short film`}>
+                      <span>AI-ASSISTED SHORT FILM</span>
+                      <strong>The Broken Door</strong>
+                    </div>
+                  )}
+                  {p.image && <span className="preview-label">PROJECT PREVIEW</span>}
                 </div>
                 <div className="project-body">
                   <h3>{p.title}</h3>
@@ -529,16 +547,17 @@ function App() {
                     ))}
                   </div>
                   <div className="project-actions">
-                    {p.links ? (
-                      <>
-                        <a href="#" onClick={(e) => e.preventDefault()}>
-                          Live Demo <ExternalLink size={13} />
-                        </a>
-                        <a href="#" onClick={(e) => e.preventDefault()}>
-                          GitHub <Code2 size={13} />
-                        </a>
-                      </>
-                    ) : (
+                    {p.liveDemo && (
+                      <a href={p.liveDemo} target="_blank" rel="noreferrer">
+                        Live Demo <ExternalLink size={13} />
+                      </a>
+                    )}
+                    {p.github && (
+                      <a href={p.github} target="_blank" rel="noreferrer">
+                        GitHub <Code2 size={13} />
+                      </a>
+                    )}
+                    {!p.liveDemo && !p.github && (
                       <span className="private">
                         Project details available on request
                       </span>

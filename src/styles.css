@@ -608,6 +608,27 @@ main {
   transition: transform .75s cubic-bezier(.2,.7,.2,1), filter .5s ease;
   animation: previewDrift 12s ease-in-out infinite alternate;
 }
+.project-preview-art {
+  background: #19372e;
+}
+.project-art {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 22px;
+  background: linear-gradient(145deg, #19372e, #111a18 72%);
+}
+.project-art span {
+  color: #87d7b6;
+  font: 600 9px var(--display);
+  letter-spacing: .12em;
+}
+.project-art strong {
+  color: #fff;
+  font: 600 27px var(--display);
+}
 .project-preview::after {
   content: "";
   position: absolute;
