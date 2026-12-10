@@ -297,6 +297,23 @@ button, input, textarea { font: inherit; }
   filter: brightness(1.04);
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-button-secondary {
+  border: 1px solid rgba(255,255,255,.55);
+  background: rgba(15,18,18,.45);
+  box-shadow: none;
+}
+
+.hero-button-secondary:hover {
+  background: rgba(255,255,255,.12);
+  box-shadow: none;
+}
+
 .hero-photo-note {
   align-self: end;
   justify-self: end;
