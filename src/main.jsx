@@ -411,19 +411,18 @@ function App() {
             <div className="about-details">
               <span className="about-eyebrow">WHO AM I?</span>
               <h2>
-                I'm Jiksa Segni, a Software Developer
-                <br className="desktop-break" /> and Computer Engineer.
+                I'm Jiksa Segni, a Full-Stack Developer and Electrical &amp;
+                Computer Engineer.
               </h2>
               <p>
-                I am an Electrical and Computer Engineering graduate from Arba
-                Minch University. I enjoy creating intuitive web applications
-                and solving practical problems with software, while bringing an
-                engineer's perspective to every project.
+                I hold a BSc in Electrical and Computer Engineering from Arba
+                Minch University, where I built a strong foundation in computing
+                and problem-solving.
               </p>
               <p>
-                My experience includes building responsive React interfaces,
-                full-stack web applications, and projects that connect software
-                with hardware.
+                My experience includes building responsive React interfaces and
+                full-stack web applications. I am especially interested in
+                artificial intelligence, machine learning, and data science.
               </p>
               <div className="about-facts">
                 <div>
