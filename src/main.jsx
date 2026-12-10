@@ -45,40 +45,33 @@ const nav = [
 const skills = [
   {
     icon: Code2,
-    title: "Frontend Development",
-    items: [
-      "React.js",
-      "Next.js",
-      "JavaScript ES6+",
-      "HTML5",
-      "CSS3",
-      "Responsive Design",
-    ],
+    title: "Frontend",
+    items: ["HTML", "CSS", "JavaScript", "React", "Next.js"],
   },
   {
-    icon: Cpu,
-    title: "Programming",
-    items: ["JavaScript", "Python", "Component-Based UI", "Problem Solving"],
+    icon: Server,
+    title: "Backend",
+    items: ["Node.js", "Express.js", "Python"],
   },
   {
-    icon: Network,
-    title: "Backend & Web",
-    items: ["Node.js", "Express.js", "REST API Fundamentals", "Git / GitHub"],
+    icon: GitBranch,
+    title: "Tools",
+    items: ["Git", "GitHub"],
   },
   {
-    icon: Wrench,
-    title: "Engineering & Tools",
-    items: [
-      "Arduino",
-      "MATLAB",
-      "Multisim",
-      "VS Code",
-      "System Troubleshooting",
-    ],
+    icon: Braces,
+    title: "Currently Learning",
+    items: ["TypeScript"],
   },
 ];
 
 const technologyIcons = {
+  React: Atom,
+  HTML: FileCode2,
+  CSS: Palette,
+  Git: GitBranch,
+  GitHub: Code2,
+  TypeScript: Braces,
   "React.js": Atom,
   "Next.js": Layers,
   "JavaScript ES6+": Braces,
