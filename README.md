@@ -8,6 +8,10 @@ This project was developed as **Task 1 – Personal Professional Portfolio Websi
 
 [Download Jiksa Segni's CV (PDF)](https://raw.githubusercontent.com/Jiksa-Segni/FUTURE_FS_01/main/public/Jiksa_Segni_Cv.pdf)
 
+## Live Portfolio
+
+[Open Jiksa Segni's portfolio](https://future-fs-01-three-ecru.vercel.app/)
+
 
 ## About the Project
 
@@ -74,7 +78,7 @@ VITE_EMAILJS_PUBLIC_KEY=your_public_key
 
 Replace the example values with the Service ID, Template ID, and Public Key from your EmailJS account. The email template must use `{{from_name}}`, `{{from_email}}`, `{{reply_to}}`, `{{subject}}`, and `{{message}}` variables.
 
-Add the deployed website's domain to the allowed origins in EmailJS. Never commit `.env.local` or put private account credentials in `VITE_*` variables; Vite includes these values in the public browser bundle.
+Add `https://future-fs-01-three-ecru.vercel.app` to the allowed origins in EmailJS. Never commit `.env.local` or put private account credentials in `VITE_*` variables; Vite includes these values in the public browser bundle.
 
 ### 5. Start the development server
 
@@ -92,7 +96,7 @@ npm run build
 
 ## Deployment
 
-Deploy the Vite project on Vercel with `npm run build` as the build command and `dist` as the output directory. Add the three `VITE_EMAILJS_*` variables in the Vercel project settings for Production (and Preview if needed), then redeploy so they are included in the build. The CV is served from `public/Jiksa_Segni_Cv.pdf` and is copied to the site root during build.
+The portfolio is deployed at [future-fs-01-three-ecru.vercel.app](https://future-fs-01-three-ecru.vercel.app/). For a Vercel deployment, use `npm run build` as the build command and `dist` as the output directory. Add the three `VITE_EMAILJS_*` variables in the Vercel project settings for Production (and Preview if needed), then redeploy so they are included in the build. The CV is served from `public/Jiksa_Segni_Cv.pdf` and is copied to the site root during build.
 
 ## Project Structure
 
