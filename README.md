@@ -122,10 +122,9 @@ FUTURE_FS_01/
 
 - GitHub: https://github.com/Jiksa-Segni
 - Email: jiksasegni21@gmail.com
-- Location: Addis Ababa, Ethiopia
 - LinkedIn:-https://www.linkedin.com/in/jiksa-segni-6a1a9a30a
 - Telegram:- https://t.me/N_i_rgb_ye
-
+- Location: Addis Ababa, Ethiopia
 ## Internship Information
 
 - **Organization:** Future Interns
