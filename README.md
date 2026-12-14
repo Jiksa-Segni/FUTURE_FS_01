@@ -4,7 +4,9 @@ A responsive personal portfolio built with **React and Vite** to showcase my pro
 
 This project was developed as **Task 1 – Personal Professional Portfolio Website** for the Future Interns Full Stack Web Development Internship.
 
-## Live Demo
+## Download CV
+
+[Download Jiksa Segni's CV (PDF)](https://raw.githubusercontent.com/Jiksa-Segni/FUTURE_FS_01/main/public/Jiksa_Segni_Cv.pdf)
 
 
 ## About the Project
@@ -70,9 +72,9 @@ VITE_EMAILJS_TEMPLATE_ID=your_template_id
 VITE_EMAILJS_PUBLIC_KEY=your_public_key
 ```
 
-Replace the example values with your own EmailJS credentials.
+Replace the example values with the Service ID, Template ID, and Public Key from your EmailJS account. The email template must use `{{from_name}}`, `{{from_email}}`, `{{reply_to}}`, `{{subject}}`, and `{{message}}` variables.
 
-**Security note:** Never commit `.env.local` or share your private configuration values.
+Add the deployed website's domain to the allowed origins in EmailJS. Never commit `.env.local` or put private account credentials in `VITE_*` variables; Vite includes these values in the public browser bundle.
 
 ### 5. Start the development server
 
@@ -90,9 +92,7 @@ npm run build
 
 ## Deployment
 
-The portfolio is deployed on Vercel at 
-
-To deploy your own copy, import the GitHub repository into Vercel and keep the detected Vite settings: `npm run build` for the build command and `dist` for the output directory. Add the three `VITE_EMAILJS_*` variables in the Vercel project settings before deploying if the contact form should send email. Vite serves the project locally with `npm run dev` and generates the production site with `npm run build`.
+Deploy the Vite project on Vercel with `npm run build` as the build command and `dist` as the output directory. Add the three `VITE_EMAILJS_*` variables in the Vercel project settings for Production (and Preview if needed), then redeploy so they are included in the build. The CV is served from `public/Jiksa_Segni_Cv.pdf` and is copied to the site root during build.
 
 ## Project Structure
 
@@ -100,7 +100,7 @@ To deploy your own copy, import the GitHub repository into Vercel and keep the d
 FUTURE_FS_01/
 ├── public/
 │   ├── images/
-│   ├── Jiksa Segni Cv.pdf
+│   ├── Jiksa_Segni_Cv.pdf
 │   └── profile.jpg
 ├── src/
 │   ├── main.jsx

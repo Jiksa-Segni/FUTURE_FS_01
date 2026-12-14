@@ -208,6 +208,15 @@ function App() {
   const [formErrors, setFormErrors] = useState({});
   const pointerRef = useRef({ x: 50, y: 50 });
   const close = () => setOpen(false);
+  const fallbackEmailBody = [
+    `Name: ${formData.from_name.trim()}`,
+    `Email: ${formData.from_email.trim()}`,
+    "",
+    formData.message.trim(),
+  ].join("\n");
+  const fallbackEmailHref = `${socials.email}?subject=${encodeURIComponent(
+    formData.subject.trim() || "Portfolio contact",
+  )}&body=${encodeURIComponent(fallbackEmailBody)}`;
 
   const handleFormChange = (event) => {
     const { name, value } = event.target;
@@ -836,6 +845,11 @@ function App() {
                   >
                     {formMessage}
                   </p>
+                )}
+                {formStatus === "error" && Object.keys(formErrors).length === 0 && (
+                  <a className="form-email-fallback" href={fallbackEmailHref}>
+                    Open your email app instead
+                  </a>
                 )}
               </form>
 

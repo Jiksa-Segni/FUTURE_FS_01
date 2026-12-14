@@ -1237,6 +1237,14 @@ main > .section:not(.about):not(.contact) {
   color: #ff7777;
 }
 
+.form-email-fallback {
+  display: inline-block;
+  margin-top: 8px;
+  color: #7be2c1;
+  font-size: 12px;
+  text-underline-offset: 3px;
+}
+
 @media (max-width: 700px) {
   .contact-form {
     padding: 20px;
