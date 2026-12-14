@@ -6,7 +6,6 @@ This project was developed as **Task 1 – Personal Professional Portfolio Websi
 
 ## Live Demo
 
-[View the live portfolio](https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/)
 
 ## About the Project
 
@@ -91,7 +90,7 @@ npm run build
 
 ## Deployment
 
-The portfolio is deployed on Vercel at [jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app](https://jiksa-segni-dev-portfolio-lfnambl0m-jiksa-segni.vercel.app/).
+The portfolio is deployed on Vercel at 
 
 To deploy your own copy, import the GitHub repository into Vercel and keep the detected Vite settings: `npm run build` for the build command and `dist` for the output directory. Add the three `VITE_EMAILJS_*` variables in the Vercel project settings before deploying if the contact form should send email. Vite serves the project locally with `npm run dev` and generates the production site with `npm run build`.
 
